@@ -1,3 +1,10 @@
+## [1.0.4](https://github.com/ExaDev/json-compose/compare/v1.0.3...v1.0.4) (2026-12-29)
+
+### Bug Fixes
+
+* **release:** let the release notes test import the TypeScript config ([dac221a](https://github.com/ExaDev/json-compose/commit/dac221a5ce3d179619ee68be9c30d8b92443fad5))
+* **release:** list every releasing commit type in notes ([c413723](https://github.com/ExaDev/json-compose/commit/c413723d2c3d9ef35d16f8c195bb3d655c45c29c))
+
 ## [1.0.3](https://github.com/ExaDev/json-compose/compare/v1.0.2...v1.0.3) (2026-12-26)
 
 ## [1.0.2](https://github.com/ExaDev/json-compose/compare/v1.0.1...v1.0.2) (2026-11-23)
