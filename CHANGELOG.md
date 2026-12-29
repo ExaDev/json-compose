@@ -1,3 +1,10 @@
+## [1.0.6](https://github.com/ExaDev/json-compose/compare/v1.0.5...v1.0.6) (2026-12-29)
+
+### Chores
+
+* **deps:** bump es-toolkit from 1.52.0 to 1.54.0 ([9ebea1b](https://github.com/ExaDev/json-compose/commit/9ebea1b454679e00d53fcc7296879b54b75c0260))
+* **deps:** bump vite from 8.3.4 to 8.4.6 ([ccad6f0](https://github.com/ExaDev/json-compose/commit/ccad6f004adc087481fe2d28346009777d2883e4))
+
 ## [1.0.5](https://github.com/ExaDev/json-compose/compare/v1.0.4...v1.0.5) (2026-12-29)
 
 ### Chores
