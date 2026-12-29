@@ -1,3 +1,10 @@
+## [1.0.7](https://github.com/ExaDev/json-compose/compare/v1.0.6...v1.0.7) (2026-12-29)
+
+### Chores
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([ed6c176](https://github.com/ExaDev/json-compose/commit/ed6c176dd1a285bdb517f88e45815c2950339a01))
+* **deps:** bump fast-uri from 3.1.8 to 3.1.9 ([ab3043e](https://github.com/ExaDev/json-compose/commit/ab3043e49aea044dcc7785651984d003657676f1))
+
 ## [1.0.6](https://github.com/ExaDev/json-compose/compare/v1.0.5...v1.0.6) (2026-12-29)
 
 ### Chores
