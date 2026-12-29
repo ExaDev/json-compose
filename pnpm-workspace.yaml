@@ -6,3 +6,8 @@ saveExact: true
 # ExaDev's own packages are exempt from the minimum release age: the gate guards against a compromised third-party maintainer, which does not apply to a package this organisation publishes itself. CI never reads the global pnpm config, so the exemption is stated here.
 minimumReleaseAgeExclude:
   - "@exadev/eslint-config"
+
+# Floors for transitive packages with published advisories.
+overrides:
+  "undici@<6.29.1": ^6.29.1
+  "undici@>=7.0.0 <7.30.1": ^7.30.1
