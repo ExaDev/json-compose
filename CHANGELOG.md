@@ -1,3 +1,9 @@
+## [1.0.5](https://github.com/ExaDev/json-compose/compare/v1.0.4...v1.0.5) (2026-12-29)
+
+### Chores
+
+* **deps-dev:** bump the minor-and-patch group across 1 directory with 10 updates ([f6593b1](https://github.com/ExaDev/json-compose/commit/f6593b1d091e599288c0b3a25058b0c6667583c0))
+
 ## [1.0.4](https://github.com/ExaDev/json-compose/compare/v1.0.3...v1.0.4) (2026-12-29)
 
 ### Bug Fixes
