@@ -1,3 +1,10 @@
+## [1.0.9](https://github.com/ExaDev/json-compose/compare/v1.0.8...v1.0.9) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** move minimatch 10 dependents to a patched 11 release ([1d3ad84](https://github.com/ExaDev/json-compose/commit/1d3ad84012dac83e4e08e6006b6f4fb345ef1bca))
+* **deps:** set floors for undici past its advisories ([f8fdc26](https://github.com/ExaDev/json-compose/commit/f8fdc26ca41f20df2d4f68e8f8ddd9fe1a625c75))
+
 ## [1.0.8](https://github.com/ExaDev/json-compose/compare/v1.0.7...v1.0.8) (2026-12-29)
 
 ### Chores
