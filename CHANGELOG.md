@@ -1,3 +1,9 @@
+## [1.0.10](https://github.com/ExaDev/json-compose/compare/v1.0.9...v1.0.10) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** raise minimatch and js-yaml floors past new advisories ([a40381a](https://github.com/ExaDev/json-compose/commit/a40381a616d7730aed004bbed09e4b9cb482dd2a))
+
 ## [1.0.9](https://github.com/ExaDev/json-compose/compare/v1.0.8...v1.0.9) (2026-12-31)
 
 ### Bug Fixes
